@@ -6,7 +6,7 @@ import (
 	"unicode"
 
 	"github.com/speakeasy-api/openapi/jsonschema/oas3"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v3"
 )
 
 // Register additional string and utility builtins without modifying builtins.go.
