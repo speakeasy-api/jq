@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v3"
 )
 
 // TestSymbolicExecuteJQ_KafkaClusterLinkTransformation tests a complex real-world JQ transformation

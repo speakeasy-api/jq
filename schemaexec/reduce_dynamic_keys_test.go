@@ -8,7 +8,7 @@ import (
 
 	gojq "github.com/speakeasy-api/jq"
 	"github.com/speakeasy-api/openapi/jsonschema/oas3"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v3"
 )
 
 // TestReduceDynamicKeys_ValueType tests that reduce with dynamic keys

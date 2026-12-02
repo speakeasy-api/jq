@@ -1,6 +1,6 @@
 module github.com/speakeasy-api/jq
 
-go 1.25.0
+go 1.26.7
 
 require (
 	github.com/google/go-cmp v0.5.4
@@ -8,15 +8,14 @@ require (
 	github.com/itchyny/timefmt-go v0.1.8
 	github.com/mattn/go-isatty v0.0.24
 	github.com/mattn/go-runewidth v0.0.27
-	github.com/speakeasy-api/openapi v1.24.1
-	gopkg.in/yaml.v3 v3.0.1
+	github.com/speakeasy-api/openapi v1.28.1
+	go.yaml.in/yaml/v3 v3.0.6
 )
 
 require (
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
-	github.com/kr/text v0.2.0 // indirect
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3 // indirect
-	golang.org/x/sync v0.22.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
-	golang.org/x/text v0.41.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 )

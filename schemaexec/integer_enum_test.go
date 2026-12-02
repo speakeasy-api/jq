@@ -6,7 +6,7 @@ import (
 
 	gojq "github.com/speakeasy-api/jq"
 	"github.com/speakeasy-api/openapi/jsonschema/oas3"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v3"
 )
 
 // Test that integer literals in JQ conditionals produce integer enums, not float enums
