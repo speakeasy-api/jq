@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/speakeasy-api/openapi/jsonschema/oas3"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v3"
 )
 
 // helper to build a string enum schema

@@ -8,7 +8,7 @@ import (
 	"sync"
 
 	"github.com/speakeasy-api/openapi/jsonschema/oas3"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v3"
 )
 
 // Fingerprinter provides schema canonicalization and hashing with caching
